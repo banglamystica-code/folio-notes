@@ -34,7 +34,7 @@ jobs:
 
       - name: Add Android platform
         run: |
-          npm install @capacitor/android
+          npm install @capacitor/android@^7.4.3
           npx cap add android
 
       - name: Sync Android
