@@ -15,6 +15,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
 
+      - name: Use latest code
+        run: |
+          if [ -d folio_work ]; then
+            cp -a folio_work/. .
+            rm -rf folio_work
+          fi
+
       - name: Setup Node
         uses: actions/setup-node@v5
         with:
